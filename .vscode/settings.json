@@ -1,0 +1,7 @@
+{
+    "[yaml]": {
+        "editor.detectIndentation": false,
+        "editor.comments.insertSpace": false,
+        "editor.insertSpaces": false
+    }
+}
