@@ -37,8 +37,8 @@ encoder:
     - length_in_range: [4, 10]
       formula: "AaBaCaZa"
 import_tables:
-  - dict/wubi86_base
-  - dict/sougou_suyu
-  - dict/sougou_computer
-  - dict/custom
+  - dicts/wubi86_base
+  - dicts/sougou_suyu
+  - dicts/sougou_computer
+  - dicts/custom
 ...
